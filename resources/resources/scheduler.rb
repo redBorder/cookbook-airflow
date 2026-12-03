@@ -1,7 +1,7 @@
 # Cookbook:: airflow
 # Resource:: scheduler
 
-actions :add, :remove, :register, :deregister
+actions :add, :remove
 default_action :add
 
 attribute :ipaddress_sync, kind_of: String, default: '127.0.0.1'
