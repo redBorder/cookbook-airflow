@@ -1,6 +1,14 @@
 cookbook-airflow CHANGELOG
 ===============
 
+## 2.0.0
+
+  - Miguel Negrón
+    - [8ab54a2] Merge pull request #17 from redBorder/improvement/#27293_minio_to_seaweed
+  - manegron
+    - [8ab54a2] Merge pull request #17 from redBorder/improvement/#27293_minio_to_seaweed
+    - [a840cbc] Swap minio by seaweed
+
 ## 1.2.2
 
   - manegron
