@@ -226,7 +226,7 @@ action :add do
     end
 
     execute 'add_minio_s3_connection' do
-      only_if { !minio_secret_key.nil? } # boolean: Chef warns on a non-boolean result
+      not_if { minio_secret_key.nil? }
       sensitive true
       command <<-EOC
         #{airflow_venv_bin} connections add #{minio_conn_id} \
