@@ -1,6 +1,14 @@
 cookbook-airflow CHANGELOG
 ===============
 
+## 3.0.0
+
+  - Miguel Negrón
+    - [ba1b53e] Merge pull request #19 from redBorder/improvement/#27292_remove_consul
+  - manegron
+    - [ba1b53e] Merge pull request #19 from redBorder/improvement/#27292_remove_consul
+    - [298c24f] Remove consul dependencies
+
 ## 2.0.0
 
   - Miguel Negrón
