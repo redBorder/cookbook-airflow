@@ -1,6 +1,13 @@
 cookbook-airflow CHANGELOG
 ===============
 
+## 3.0.1
+
+  - Miguel Negrón
+    - [ca55a6c] Merge pull request #20 from redBorder/feature/sbom
+  - manegron
+    - [ca55a6c] Generate the SBOM and the vulnerability report of each release
+
 ## 3.0.0
 
   - Miguel Negrón
