@@ -1,6 +1,13 @@
 cookbook-airflow CHANGELOG
 ===============
 
+## 3.0.3
+
+  - Miguel Negrón
+    - [c704638] Merge pull request #25 from redBorder/improvement/#28023_actions_node24
+  - manegron
+    - [2ba16b8] Update the pinned actions to their Node 24 versions
+
 ## 3.0.2
 
   - Miguel Negrón
