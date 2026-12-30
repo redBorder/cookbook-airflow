@@ -1,6 +1,13 @@
 cookbook-airflow CHANGELOG
 ===============
 
+## 3.0.2
+
+  - Miguel Negrón
+    - [8e564e8] Merge pull request #21 from redBorder/improvement/#27985_pin_ci_tools
+  - manegron
+    - [2bbc64a] Pin the CI tools and restrict the workflow token
+
 ## 3.0.1
 
   - Miguel Negrón
