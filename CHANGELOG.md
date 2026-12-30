@@ -1,6 +1,13 @@
 cookbook-airflow CHANGELOG
 ===============
 
+## 3.0.4
+
+  - Miguel Negrón
+    - [d77c439] Merge pull request #26 from redBorder/improvement/#28026_cookbook_sbom_deps
+  - manegron
+    - [f4d09e9] Add the cookbook dependencies and the installed packages to the SBOM
+
 ## 3.0.3
 
   - Miguel Negrón
